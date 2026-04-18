@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #755661;
+  --color-primary-container: #fad0dd;
+  --color-on-primary-container: #775762;
+  --color-secondary: #396476;
+  --color-secondary-container: #bae6fc;
+  --color-tertiary: #5c5f62;
+  --color-surface: #f8f9fa;
+  --color-surface-container-low: #f3f4f5;
+  --color-surface-container-highest: #e1e3e4;
+  --color-on-surface: #191c1d;
+  --color-on-surface-variant: #4f4447;
+  --color-outline-variant: #d2c3c6;
+
+  @keyframes heartbeat-glow {
+    0%, 100% {
+      box-shadow: 0 0 5px rgba(244, 63, 94, 0.4), 0 0 10px rgba(244, 63, 94, 0.2);
+      transform: scale(1);
+    }
+    50% {
+      box-shadow: 0 0 20px rgba(244, 63, 94, 0.8), 0 0 30px rgba(244, 63, 94, 0.4);
+      transform: scale(1.05);
+    }
+  }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap');
+
+body {
+  @apply font-body bg-surface text-on-surface;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.glass-morphism {
+  @apply bg-white/70 backdrop-blur-xl border-b border-white/20;
+}
+
+.photocard-aspect {
+  aspect-ratio: 58 / 88;
+}
